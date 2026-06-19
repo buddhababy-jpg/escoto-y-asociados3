@@ -1,0 +1,15 @@
+{
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/nosotros", "destination": "/nosotros.html" },
+    { "source": "/servicios", "destination": "/servicios.html" },
+    { "source": "/capacitacion", "destination": "/capacitacion.html" },
+    { "source": "/galeria", "destination": "/galeria.html" },
+    { "source": "/contacto", "destination": "/contacto.html" },
+    { "source": "/beneficios-empleados", "destination": "/beneficios-empleados.html" },
+    { "source": "/reclamaciones", "destination": "/reclamaciones.html" },
+    { "source": "/riesgos-construccion", "destination": "/riesgos-construccion.html" },
+    { "source": "/riesgos-corporativos", "destination": "/riesgos-corporativos.html" },
+    { "source": "/riesgos-personales", "destination": "/riesgos-personales.html" }
+  ]
+}
